@@ -24,7 +24,15 @@
 @media(max-width:700px){.promo-month-box{display:block;padding:22px}.promo-month h2{font-size:29px}.promo-month-btn{margin-top:16px}}
 
 .promo-month-art-link{display:block;text-decoration:none}
-.promo-month-art{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 8px 24px rgba(65,32,8,.18)}
+.promo-month-art{
+  display:block;
+  width:100%;
+  max-width:420px;
+  height:auto;
+  margin:0 auto;
+  border-radius:14px;
+  box-shadow:0 8px 24px rgba(65,32,8,.18);
+}
 
 .promo-buy-wrap{text-align:center;margin:18px 0 4px}
 .promo-buy-btn{display:inline-block;background:#198754;color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:14px 24px;border-radius:10px;box-shadow:0 5px 16px rgba(0,0,0,.14);transition:transform .15s ease,box-shadow .15s ease}
